@@ -1,4 +1,21 @@
+# ═══════════════════════════════════════
+# app-ads.txt — BDM Game Dev
+# Last Updated: 31 July 2026
+# Covers all games under baivab-gamedev.github.io
+# ═══════════════════════════════════════
+
+# ── DIRECT RELATIONSHIPS ───────────────
+
+# Google AdMob
 google.com, pub-3760784079872764, DIRECT, f08c47fec0942fa0
+
+# Unity Ads
+unity.com, 135198300, DIRECT, 96cabb5fbdde37a7
+
+# IronSource
+ironsrc.com, 671713, DIRECT
+
+# ── UNITY RESELLERS ────────────────────
 appnexus.com, 14230, RESELLER, f5ab79cb980f11d1
 appnexus.com, 6849, RESELLER
 appnexus.com, 11826, RESELLER, f5ab79cb980f11d1
@@ -114,11 +131,9 @@ triplelift.com, 14798, RESELLER, 6c33edb13117fd86
 triplelift.com, 6998, RESELLER, 6c33edb13117fd86
 triplelift.com, 14705-eb, RESELLER
 triplelift.com, 14716, RESELLER, 6c33edb13117fd86
-unity.com, 135198300, DIRECT, 96cabb5fbdde37a7
 video.unrulymedia.com, 144138083, RESELLER
 video.unrulymedia.com, 703273072, RESELLER
 video.unrulymedia.com, 389957698, RESELLER
 video.unrulymedia.com, 201313863, RESELLER
 video.unrulymedia.com, 290726769, RESELLER
 video.unrulymedia.com, 657436911, RESELLER
-ironsrc.com, 671713, DIRECT
