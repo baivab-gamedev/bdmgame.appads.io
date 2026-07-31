@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>App Ads.txt</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background: #f9f9f9;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: auto;
+        }
+        pre {
+            background: #fff;
+            padding: 20px;
+            border: 1px solid #ddd;
+            overflow-x: auto;
+        }
+        a {
+            color: #0077cc;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>App Ads.txt</h1>
+        <p>This domain hosts the <strong>app-ads.txt</strong> file for advertising verification.</p>
+
+```
+    <p>You can view it directly here:</p>
+    <p><a href="app-ads.txt">app-ads.txt</a></p>
+
+    <h2>Contents</h2>
+    <pre id="content">Loading...</pre>
+</div>
+
+<script>
+    fetch('app-ads.txt')
+        .then(response => response.text())
+        .then(data => {
+            document.getElementById('content').textContent = data;
+        })
+        .catch(() => {
+            document.getElementById('content').textContent = "Unable to load app-ads.txt.";
+        });
+</script>
+```
+
+</body>
+</html>
